@@ -133,6 +133,23 @@ export const PROJECTS: Project[] = [
     tags: ["Python", "FastAPI", "SQLite / SQL", "Streamlit"],
     repoUrl: "https://github.com/FranciscoLuisCarrillo/fintech-api-sla-monitor",
   },
+  {
+    title: "Smart EDA & Data Quality Studio",
+    subtitle: "Auditoría automática de datos y perfilado estadístico",
+    period: "Data Analytics · 2026",
+    status: "operativo",
+    folderLabel: "smart-eda",
+    description:
+      "Aplicación analítica multipropósito para auditar datasets (.csv/.xlsx) o explorar casos clásicos de Kaggle. Calcula un Score de Salud (0-100%), detecta outliers por método IQR y genera visualizaciones interactivas y reportes ejecutivos.",
+    beforeText:
+      "Exploración manual y repetitiva en notebooks: revisar nulos, duplicados y outliers requería reescribir código desde cero por cada archivo.",
+    afterText:
+      "Auditoría instantánea con un clic: Score de Salud automático, gráficos interactivos con Plotly (P95, Pareto, correlación) y reporte descargable.",
+    connectionLabel: "auditado",
+    imageUrl: "/projects/smart-eda.png",
+    tags: ["Python", "Pandas", "Plotly", "Streamlit", "Data Quality"],
+    repoUrl: "https://github.com/FranciscoLuisCarrillo/smart-eda-studio",
+  },
   
 ];
 
