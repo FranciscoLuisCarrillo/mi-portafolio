@@ -150,6 +150,23 @@ export const PROJECTS: Project[] = [
     tags: ["Python", "Pandas", "Plotly", "Streamlit", "Data Quality"],
     repoUrl: "https://github.com/FranciscoLuisCarrillo/smart-eda-studio",
   },
+  {
+    title: "BYMA Quant Screener & Arbitrage Monitor",
+    subtitle: "Dólar implícito MEP/CCL, liquidez y curva de cauciones",
+    period: "Fintech & Quant · 2026",
+    status: "operativo",
+    folderLabel: "byma-quant",
+    description:
+      "Monitor cuantitativo conectado a las APIs públicas de BYMA Data. Calcula tipos de cambio implícitos (MEP/CCL) y brechas de arbitraje entre bonos soberanos, evalúa liquidez por Spread Bid-Ask y fuerza intradiaria (IBS) en acciones líderes, y grafica la curva de cauciones.",
+    beforeText:
+      "Seguimiento fragmentado en planillas manuales para cruzar precios ARS vs. USD (D/C), calcular spreads de liquidez y detectar oportunidades de arbitraje en rueda.",
+    afterText:
+      "Screener cuantitativo unificado con cálculo automático de MEP/CCL por especie, alertas de arbitraje, mapa de momentum IBS y curva de tasas en tiempo real.",
+    connectionLabel: "conectado",
+    imageUrl: "/projects/byma-screener.png",
+    tags: ["Python", "BYMA API", "Pandas", "Plotly", "Streamlit"],
+    repoUrl: "https://github.com/FranciscoLuisCarrillo/byma-quant-screener",
+  },
   
 ];
 
