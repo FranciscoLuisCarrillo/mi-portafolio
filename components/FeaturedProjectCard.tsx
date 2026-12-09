@@ -1,3 +1,4 @@
+import { ExternalLink } from "lucide-react";
 import { Project } from "../app/data";
 
 export function FeaturedProjectCard({ project }: { project: Project }) {
@@ -11,6 +12,7 @@ export function FeaturedProjectCard({ project }: { project: Project }) {
             href={project.demoUrl || project.repoUrl}
             target="_blank"
             rel="noopener noreferrer"
+            title={project.demoUrl ? "Abrir aplicación en vivo" : "Ver repositorio en GitHub"}
             className="relative w-64 h-48 flex items-end justify-center cursor-pointer [perspective:1000px]"
           >
             {/* Tapa trasera de la carpeta */}
@@ -89,16 +91,30 @@ export function FeaturedProjectCard({ project }: { project: Project }) {
             </div>
           </div>
 
-          {/* Footer de la tarjeta: Enlace y Stack */}
+          {/* Footer de la tarjeta: Acciones y Stack */}
           <div className="flex flex-wrap items-center justify-between gap-4 pt-2">
-            <a
-              href={project.repoUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 text-sm font-medium text-sky-400 hover:text-sky-300 transition-colors"
-            >
-              Ver el proyecto <span aria-hidden="true">→</span>
-            </a>
+            <div className="flex flex-wrap items-center gap-4">
+              {project.demoUrl && (
+                <a
+                  href={project.demoUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 rounded-lg bg-emerald-500/15 border border-emerald-500/40 px-3 py-1.5 text-xs sm:text-sm font-semibold text-emerald-300 hover:bg-emerald-500/25 hover:text-emerald-200 transition-colors"
+                >
+                  <ExternalLink className="w-3.5 h-3.5" />
+                  <span>Probar en vivo</span>
+                </a>
+              )}
+
+              <a
+                href={project.repoUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 text-sm font-medium text-sky-400 hover:text-sky-300 transition-colors"
+              >
+                Ver código en GitHub <span aria-hidden="true">→</span>
+              </a>
+            </div>
 
             <div className="flex flex-wrap gap-1.5">
               {project.tags.map((tag) => (
