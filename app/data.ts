@@ -149,7 +149,6 @@ export const PROJECTS: Project[] = [
     imageUrl: "/projects/byma-fi-curve.png",
     tags: ["Python", "Newton-Raphson", "Quant Finance", "Streamlit", "Plotly", "HTTPX"],
     repoUrl: "https://github.com/FranciscoLuisCarrillo/byma-fixed-income-curve",
-    liveUrl: "https://byma-fixed-income-curve.streamlit.app", // Tu URL de Streamlit Cloud
   },
   {
     title: "BYMA Market Data Warehouse & SQL Pipeline",
