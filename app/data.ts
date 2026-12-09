@@ -99,7 +99,10 @@ export const OTHER_EXPERIENCE = [
   },
 ];
 
+export type ProjectCategory = "byma" | "analytics";
+
 export interface Project {
+  category: ProjectCategory;
   title: string;
   subtitle: string;
   period: string;
@@ -115,42 +118,22 @@ export interface Project {
   demoUrl?: string;
 }
 
+export const PROJECT_GROUPS: { id: ProjectCategory; title: string; subtitle: string }[] = [
+  {
+    id: "byma",
+    title: "Ecosistema Mercado de Capitales & APIs de BYMA",
+    subtitle: "Trilogía de soluciones financieras conectadas en tiempo real a BYMA Data APIs",
+  },
+  {
+    id: "analytics",
+    title: "Observabilidad Fintech & Analítica Exploratoria (EDA)",
+    subtitle: "Auditoría de contratos API, monitoreo de SLAs y perfilado estadístico de datos",
+  },
+];
+
 export const PROJECTS: Project[] = [
-    {
-    title: "BYMA Quant Screener & Arbitrage Monitor",
-    subtitle: "Dólar implícito MEP/CCL, liquidez y curva de cauciones",
-    period: "Fintech & Quant · 2026",
-    status: "operativo",
-    folderLabel: "byma-quant",
-    description:
-      "Monitor cuantitativo conectado a las APIs públicas de BYMA Data. Calcula tipos de cambio implícitos (MEP/CCL) y brechas de arbitraje entre bonos soberanos, evalúa liquidez por Spread Bid-Ask y fuerza intradiaria (IBS) en acciones líderes, y grafica la curva de cauciones.",
-    beforeText:
-      "Seguimiento fragmentado en planillas manuales para cruzar precios ARS vs. USD (D/C), calcular spreads de liquidez y detectar oportunidades de arbitraje en rueda.",
-    afterText:
-      "Screener cuantitativo unificado con cálculo automático de MEP/CCL por especie, alertas de arbitraje, mapa de momentum IBS y curva de tasas en tiempo real.",
-    connectionLabel: "conectado",
-    imageUrl: "/projects/byma-screener.png",
-    tags: ["Python", "BYMA API", "Pandas", "Plotly", "Streamlit"],
-    repoUrl: "https://github.com/FranciscoLuisCarrillo/byma-quant-screener",
-  },
   {
-    title: "BYMA Fixed Income Yield Curve & Arbitrage Monitor",
-    subtitle: "Curva de rendimientos y detección de desarbitrajes de Renta Fija en tiempo real",
-    period: "Quant Finance · 2026",
-    status: "operativo",
-    folderLabel: "byma-fixed-income",
-    description:
-      "Monitor de curvas de rendimientos en tiempo real para LECAPs/BONCAPs en pesos y Bonos Soberanos Hard Dollar (USD) operados en BYMA. Calcula TEM, TNA, TIR mediante método numérico Newton-Raphson, Modified Duration, paridades técnicas y ajusta una curva de tasas teórica mediante regresión logarítmica para detectar desarbitrajes y desvíos en puntos básicos (bps).",
-    beforeText:
-      "Consulta aislada de cotizaciones de bonos sin análisis de flujos, cálculo de Duration, TIR por Newton-Raphson ni modelado de curvas de tasas.",
-    afterText:
-      "Motor cuantitativo de renta fija en vivo con ajuste logarítmico de curvas de rendimiento, detección automatizada de desarbitrajes (bps) y simulador de inversión.",
-    connectionLabel: "tiempo real",
-    imageUrl: "/projects/byma-fi-curve.png",
-    tags: ["Python", "Newton-Raphson", "Quant Finance", "Streamlit", "Plotly", "HTTPX"],
-    repoUrl: "https://github.com/FranciscoLuisCarrillo/byma-fixed-income-curve",
-  },
-  {
+    category: "byma",
     title: "BYMA Market Data Warehouse & SQL Pipeline",
     subtitle: "Arquitectura Medallion (Bronze/Silver/Gold) con DuckDB y GitHub Actions",
     period: "Data Engineering · 2026",
@@ -166,8 +149,48 @@ export const PROJECTS: Project[] = [
     imageUrl: "/projects/byma-dw.png",
     tags: ["Python", "DuckDB", "SQL", "Parquet", "GitHub Actions", "Streamlit"],
     repoUrl: "https://github.com/FranciscoLuisCarrillo/byma-market-data-warehouse",
+    demoUrl: "https://byma-data-warehouse.streamlit.app",
   },
   {
+    category: "byma",
+    title: "BYMA Fixed Income Yield Curve & Arbitrage Monitor",
+    subtitle: "Curva de rendimientos y detección de desarbitrajes de Renta Fija en tiempo real",
+    period: "Quant Finance · 2026",
+    status: "operativo",
+    folderLabel: "byma-fixed-income",
+    description:
+      "Monitor de curvas de rendimientos en tiempo real para LECAPs/BONCAPs en pesos y Bonos Soberanos Hard Dollar (USD) operados en BYMA. Calcula TEM, TNA, TIR mediante método numérico Newton-Raphson, Modified Duration, paridades técnicas y ajusta una curva de tasas teórica mediante regresión logarítmica para detectar desarbitrajes y desvíos en puntos básicos (bps).",
+    beforeText:
+      "Consulta aislada de cotizaciones de bonos sin análisis de flujos, cálculo de Duration, TIR por Newton-Raphson ni modelado de curvas de tasas.",
+    afterText:
+      "Motor cuantitativo de renta fija en vivo con ajuste logarítmico de curvas de rendimiento, detección automatizada de desarbitrajes (bps) y simulador de inversión.",
+    connectionLabel: "tiempo real",
+    imageUrl: "/projects/byma-fi-curve.png",
+    tags: ["Python", "Newton-Raphson", "Quant Finance", "Streamlit", "Plotly", "HTTPX"],
+    repoUrl: "https://github.com/FranciscoLuisCarrillo/byma-fixed-income-curve",
+    demoUrl: "https://byma-fixed-income.streamlit.app",
+  },
+  {
+    category: "byma",
+    title: "BYMA Quant Screener & Arbitrage Monitor",
+    subtitle: "Dólar implícito MEP/CCL, liquidez y curva de cauciones",
+    period: "Fintech & Quant · 2026",
+    status: "operativo",
+    folderLabel: "byma-quant",
+    description:
+      "Monitor cuantitativo conectado a las APIs públicas de BYMA Data. Calcula tipos de cambio implícitos (MEP/CCL) y brechas de arbitraje entre bonos soberanos, evalúa liquidez por Spread Bid-Ask y fuerza intradiaria (IBS) en acciones líderes, y grafica la curva de cauciones.",
+    beforeText:
+      "Seguimiento fragmentado en planillas manuales para cruzar precios ARS vs. USD (D/C), calcular spreads de liquidez y detectar oportunidades de arbitraje en rueda.",
+    afterText:
+      "Screener cuantitativo unificado con cálculo automático de MEP/CCL por especie, alertas de arbitraje, mapa de momentum IBS y curva de tasas en tiempo real.",
+    connectionLabel: "conectado",
+    imageUrl: "/projects/byma-screener.png",
+    tags: ["Python", "BYMA API", "Pandas", "Plotly", "Streamlit"],
+    repoUrl: "https://github.com/FranciscoLuisCarrillo/byma-quant-screener",
+    demoUrl: "https://byma-quant-screener.streamlit.app",
+  },
+  {
+    category: "analytics",
     title: "Fintech SLA Monitor",
     subtitle: "Observabilidad y auditoría de contratos API",
     period: "Fintech · 2026",
@@ -185,6 +208,7 @@ export const PROJECTS: Project[] = [
     repoUrl: "https://github.com/FranciscoLuisCarrillo/fintech-api-sla-monitor",
   },
   {
+    category: "analytics",
     title: "Smart EDA & Data Quality Studio",
     subtitle: "Auditoría automática de datos y perfilado estadístico",
     period: "Data Analytics · 2026",
@@ -201,7 +225,6 @@ export const PROJECTS: Project[] = [
     tags: ["Python", "Pandas", "Plotly", "Streamlit", "Data Quality"],
     repoUrl: "https://github.com/FranciscoLuisCarrillo/smart-eda-studio",
   },
-
 ];
 
 export const SKILLS = {

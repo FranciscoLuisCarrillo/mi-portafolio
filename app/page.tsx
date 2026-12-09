@@ -4,7 +4,6 @@ import { useState } from "react";
 import { FeaturedProjectCard } from "../components/FeaturedProjectCard";
 import {
   Mail,
-  ExternalLink,  
   FolderGit2,
   Briefcase,
   Terminal,
@@ -20,6 +19,7 @@ import {
   PRIMARY_EXPERIENCE,
   OTHER_EXPERIENCE,
   PROJECTS,
+  PROJECT_GROUPS,
   SKILLS,
   EDUCATION,
   CERTIFICATIONS,
@@ -308,18 +308,37 @@ export default function Home() {
           </div>
         </section>
 
-        {/* Proyectos Destacados */}
-        <section id="proyectos" className="space-y-8 scroll-mt-24">
+        {/* Proyectos Destacados agrupados por dominio */}
+        <section id="proyectos" className="space-y-10 scroll-mt-24">
           <div className="flex items-center gap-2.5 text-slate-100">
             <FolderGit2 className="w-5 h-5 text-sky-400" />
             <h2 className="text-xl sm:text-2xl font-semibold tracking-tight">
               Proyectos Destacados
             </h2>
           </div>
-          <div className="space-y-6">
-            {PROJECTS.map((project, index) => (
-              <FeaturedProjectCard key={index} project={project} />
-            ))}
+
+          <div className="space-y-12">
+            {PROJECT_GROUPS.map((group) => {
+              const groupProjects = PROJECTS.filter((p) => p.category === group.id);
+              return (
+                <div key={group.id} className="space-y-6">
+                  <div className="border-l-2 border-sky-400 pl-3.5 space-y-0.5">
+                    <h3 className="text-base sm:text-lg font-semibold text-slate-100">
+                      {group.title}
+                    </h3>
+                    <p className="text-xs sm:text-sm text-slate-400">
+                      {group.subtitle}
+                    </p>
+                  </div>
+
+                  <div className="space-y-6">
+                    {groupProjects.map((project, index) => (
+                      <FeaturedProjectCard key={index} project={project} />
+                    ))}
+                  </div>
+                </div>
+              );
+            })}
           </div>
         </section>
 
