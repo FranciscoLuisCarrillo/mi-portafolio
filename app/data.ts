@@ -134,6 +134,24 @@ export const PROJECTS: Project[] = [
     repoUrl: "https://github.com/FranciscoLuisCarrillo/byma-quant-screener",
   },
   {
+    title: "BYMA Fixed Income Yield Curve & Arbitrage Monitor",
+    subtitle: "Curva de rendimientos y detección de desarbitrajes de Renta Fija en tiempo real",
+    period: "Quant Finance · 2026",
+    status: "operativo",
+    folderLabel: "byma-fixed-income",
+    description:
+      "Monitor de curvas de rendimientos en tiempo real para LECAPs/BONCAPs en pesos y Bonos Soberanos Hard Dollar (USD) operados en BYMA. Calcula TEM, TNA, TIR mediante método numérico Newton-Raphson, Modified Duration, paridades técnicas y ajusta una curva de tasas teórica mediante regresión logarítmica para detectar desarbitrajes y desvíos en puntos básicos (bps).",
+    beforeText:
+      "Consulta aislada de cotizaciones de bonos sin análisis de flujos, cálculo de Duration, TIR por Newton-Raphson ni modelado de curvas de tasas.",
+    afterText:
+      "Motor cuantitativo de renta fija en vivo con ajuste logarítmico de curvas de rendimiento, detección automatizada de desarbitrajes (bps) y simulador de inversión.",
+    connectionLabel: "tiempo real",
+    imageUrl: "/projects/byma-fi-curve.png",
+    tags: ["Python", "Newton-Raphson", "Quant Finance", "Streamlit", "Plotly", "HTTPX"],
+    repoUrl: "https://github.com/FranciscoLuisCarrillo/byma-fixed-income-curve",
+    liveUrl: "https://byma-fixed-income-curve.streamlit.app", // Tu URL de Streamlit Cloud
+  },
+  {
     title: "BYMA Market Data Warehouse & SQL Pipeline",
     subtitle: "Arquitectura Medallion (Bronze/Silver/Gold) con DuckDB y GitHub Actions",
     period: "Data Engineering · 2026",
