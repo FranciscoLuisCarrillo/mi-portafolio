@@ -134,6 +134,23 @@ export const PROJECTS: Project[] = [
     repoUrl: "https://github.com/FranciscoLuisCarrillo/byma-quant-screener",
   },
   {
+    title: "BYMA Market Data Warehouse & SQL Pipeline",
+    subtitle: "Arquitectura Medallion (Bronze/Silver/Gold) con DuckDB y GitHub Actions",
+    period: "Data Engineering · 2026",
+    status: "operativo",
+    folderLabel: "byma-dw",
+    description:
+      "Data Warehouse automatizado del mercado de capitales argentino bajo arquitectura Medallion (Bronze JSON → Silver Parquet → Gold DuckDB). Combina backfill histórico de 90 días con ingesta diaria programada vía GitHub Actions desde las APIs de BYMA y calcula SMA 20/50, Bandas de Bollinger, Volatilidad y RSI 14 mediante Window Functions en SQL.",
+    beforeText:
+      "Consultas puntuales de cierre sin persistencia histórica ni cálculo automatizado de indicadores técnicos sobre las APIs públicas de BYMA.",
+    afterText:
+      "Pipeline diario idempotente orquestado en GitHub Actions con almacenamiento columnar en Parquet, motor analítico en DuckDB y consola SQL interactiva.",
+    connectionLabel: "automatizado",
+    imageUrl: "/projects/byma-dw.png",
+    tags: ["Python", "DuckDB", "SQL", "Parquet", "GitHub Actions", "Streamlit"],
+    repoUrl: "https://github.com/FranciscoLuisCarrillo/byma-market-data-warehouse",
+  },
+  {
     title: "Fintech SLA Monitor",
     subtitle: "Observabilidad y auditoría de contratos API",
     period: "Fintech · 2026",
