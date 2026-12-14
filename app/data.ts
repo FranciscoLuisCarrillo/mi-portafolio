@@ -4,7 +4,7 @@ export const PROFILE = {
   role: "Technical Product Owner & Scrum Master",
   availability: "Product Owner / Scrum Master / Data Analytics + BI",
   summary:
-    "Especializado en liderar células cross-product, gestión del ciclo de vida de software (SDLC), interoperabilidad de plataformas transaccionales y adopción de APIs bursátiles. Experiencia comprobada reduciendo tiempos de onboarding en un 80% mediante auditoría funcional, definición de KPIs y articulación entre negocio, desarrollo externo e infraestructura.",
+    "Technical Product Owner y Scrum Master con sólida trayectoria en el mercado de capitales y ecosistema fintech (Primary / A3 Mercados) y formación en programación (UTN). Especializado en liderar células cross-product, product discovery, gestión del ciclo de vida de software (SDLC), definición de OKRs, interoperabilidad de plataformas transaccionales y adopción de APIs bursátiles. Experiencia comprobada reduciendo tiempos de onboarding en un 80% mediante auditoría funcional, métricas clave y articulación entre negocio, desarrollo externo e infraestructura.",
   location: "Buenos Aires, Argentina",
   email: "carrillo.francisco.luis@gmail.com",
   github: "https://github.com/FranciscoLuisCarrillo",
@@ -58,13 +58,13 @@ export const PRIMARY_EXPERIENCE = {
       ],
       tags: ["reMarkets", "Trading Algorítmico", "Linux / VMs", "SDLC"],
     },
-    {
+{
       role: "Product Owner (Mobile)",
       period: "Ene 2022 – Oct 2023",
       highlights: [
-        "Actué como nexo técnico-funcional con el desarrollador externo para liderar el lanzamiento de la nueva versión de la app Mobile, coordinando su rediseño integral de UI/UX, branding e informes de avance y riesgos.",
+        "Actué como nexo técnico-funcional con el desarrollador externo y conduje instancias de product discovery e investigación con usuarios para liderar el lanzamiento de la nueva versión de la app Mobile, coordinando su rediseño integral de UI/UX, branding e informes de avance y riesgos.",
       ],
-      tags: ["Mobile App", "Gestión de Proveedores", "UI/UX", "Roadmap"],
+      tags: ["Mobile App", "Product Discovery", "Gestión de Proveedores", "UI/UX", "Roadmap"],
     },
     {
       role: "Analista de Ecosistema & Developer Relations",
@@ -230,6 +230,8 @@ export const PROJECTS: Project[] = [
 export const SKILLS = {
   "Gestión Ágil & Producto": [
     "Scrum (Scrum Master)",
+    "Product Discovery",
+    "Investigación de Usuarios",
     "Priorización de Backlog & Roadmap",
     "Gestión de SDLC",
     "Interoperabilidad de Sistemas",
@@ -245,6 +247,7 @@ export const SKILLS = {
     "Servidores Linux / VMs (PuTTY, logs)",
     "SQL & Python (Pandas)",
     "Qlik & Power BI",
+    "IA aplicada (documentación técnica, flujos de desarrollo y testing)",
   ],
   "Dominio de Negocio": [
     "Mercado de Capitales",

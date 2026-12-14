@@ -5,9 +5,22 @@ import "./globals.css";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Francisco Luis Carrillo | Technical Product Owner & Scrum Master",
+  title: "Francisco Luis Carrillo | Technical Product Owner & Data Analytics",
   description:
-    "Technical Product Owner y Scrum Master especializado en mercado de capitales, interoperabilidad financiera, APIs bursátiles y análisis de datos.",
+    "Technical Product Owner & Scrum Master especializado en Product Discovery, OKRs, interoperabilidad de sistemas, APIs bursátiles y Data Engineering / BI en Mercado de Capitales.",
+  keywords: [
+    "Technical Product Owner",
+    "Product Discovery",
+    "Scrum Master",
+    "OKRs",
+    "Mercado de Capitales",
+    "BYMA",
+    "Fintech",
+    "Data Analytics",
+    "Python",
+    "SQL",
+    "DuckDB",
+  ],
 };
 
 export default function RootLayout({
