@@ -9,7 +9,6 @@ export const PROFILE = {
   email: "carrillo.francisco.luis@gmail.com",
   github: "https://github.com/FranciscoLuisCarrillo",
   linkedin: "https://www.linkedin.com/in/franciscoluiscarrillo",
-  cvUrl: "/cv-francisco-carrillo.pdf",
   avatarUrl: "/avatar.jpeg",
 };
 

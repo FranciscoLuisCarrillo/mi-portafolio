@@ -7,7 +7,6 @@ import {
   FolderGit2,
   Briefcase,
   Terminal,
-  FileDown,
   GraduationCap,
   Check,
   Copy,
@@ -129,18 +128,10 @@ export default function Home() {
             </p>
             <div className="flex flex-wrap gap-2.5 sm:gap-3 pt-2">
               <a
-                href={PROFILE.cvUrl}
-                download="Francisco_Luis_Carrillo_CV_PO.pdf"
-                className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-sky-500 text-slate-950 font-semibold text-xs sm:text-sm hover:bg-sky-400 transition-all shadow-md shadow-sky-500/10"
-              >
-                <FileDown className="w-4 h-4" />
-                Descargar CV
-              </a>
-              <a
                 href={PROFILE.github}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg bg-slate-100 text-slate-950 font-medium text-xs sm:text-sm hover:bg-white transition-colors"
+                className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-sky-500 text-slate-950 font-semibold text-xs sm:text-sm hover:bg-sky-400 transition-all shadow-md shadow-sky-500/10"
               >
                 <GithubIcon className="w-4 h-4" />
                 GitHub
